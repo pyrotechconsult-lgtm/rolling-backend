@@ -1,0 +1,9 @@
+runs: 200
+p50_ms: 0.12587250000706263
+p95_ms: 0.15998499998204352
+max_ms: 0.19071799999892391
+limit_ms: 200.0
+python: 3.12.3
+platform: Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39
+excludes: import, construction and I/O
+pass: True

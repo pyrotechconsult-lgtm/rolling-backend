@@ -1,0 +1,5 @@
+twin_tag,unit,plant_tag,plant_unit,scale,offset,sensor_position_m,sample_ms,uncertainty,calibration_id,owner,approved_by
+force,MN,,,,,,,,,,
+exit_gauge,mm,,,,,,,,,,
+temp,degC,,,,,,,,,,
+speed,m/s,,,,,,,,,,

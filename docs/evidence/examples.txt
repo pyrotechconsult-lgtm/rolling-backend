@@ -1,0 +1,10 @@
+hot: reduced 11.004 MN, 672.23 C, 19.377 kWh/t | industrial 10.34 MN | MPC FEASIBLE first move {'gap_um': -25.0, 'cooling_ratio': 0.08}
+cold: reduced 9.178 MN, 42.74 C, 41.848 kWh/t | industrial 14.65 MN | MPC FEASIBLE first move {'gap_um': -6.25, 'cooling_ratio': 0.08}
+reversing cold example, 5 passes on one stand: 8.75 MN
+hsm_crm: 267 t/h, 184 kWh/t, 1.84 GJ/t, bottleneck Continuous annealing line 78 %
+hsm: 400 t/h, 99 kWh/t, 1.29 GJ/t, bottleneck Slab yard 77 %
+integrated: 320 t/h, 262 kWh/t, 1.02 GJ/t, bottleneck Continuous annealing line 94 %
+thin_slab: 147 t/h, 573 kWh/t, 0.35 GJ/t, bottleneck Electric arc furnace 96 %
+plate: 107 t/h, 77 kWh/t, 1.47 GJ/t, bottleneck Plate shearing line 65 %
+steckel: 93 t/h, 84 kWh/t, 1.44 GJ/t, bottleneck Steckel mill 55 %
+cold_reroller: 40 t/h, 148 kWh/t, 0.96 GJ/t, bottleneck Batch annealing (H2 bell) 72 %

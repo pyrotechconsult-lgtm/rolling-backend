@@ -1,0 +1,14 @@
+line,product_family,phase,metric,unit,data_window,baseline,allowable_bound,required_confidence,observed,reviewer,status
+,,,force error MAE,MN,,,,,,,BLOCKING: bound missing
+,,,torque error,kN.m,,,,,,,BLOCKING: bound missing
+,,,exit gauge RMS,um,,,,,,,BLOCKING: bound missing
+,,,finishing temperature error,degC,,,,,,,BLOCKING: bound missing
+,,,coiling temperature error,degC,,,,,,,BLOCKING: bound missing
+,,,profile C40 error,um,,,,,,,BLOCKING: bound missing
+,,,tension excursion,MPa,,,,,,,BLOCKING: bound missing
+,,,yield,%,,,,,,,BLOCKING: bound missing
+,,,energy per good tonne,kWh/t,,,,,,,BLOCKING: bound missing
+,,,uncertainty coverage,%,,,,,,,BLOCKING: bound missing
+,,,false alarms,per shift,,,,,,,BLOCKING: bound missing
+,,,solver time p99,ms,,,,,,,BLOCKING: bound missing
+,,,fallback rate,%,,,,,,,BLOCKING: bound missing

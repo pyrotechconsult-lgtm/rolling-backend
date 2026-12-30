@@ -1,0 +1,16 @@
+group,field,unit,value,valid_range,source,owner,status,example
+Product,grade and heat chemistry,%,,,,,blocking,"C 0.05, Mn 0.35, Si 0.02"
+Product,entry thickness and tolerance,mm,,,,,blocking,18 +/- 0.2
+Equipment,stands and order,-,,,,,blocking,F1 to F6
+Equipment,work roll diameter range,mm,,,,,blocking,640 to 700
+Equipment,mill modulus by stand,MN/mm,,,,,blocking,5.5
+Equipment,force limit by stand,MN,,,,,blocking,38
+Equipment,torque-speed curve by stand,kN.m vs rpm,,,,,blocking,table
+Geometry,stand spacing,m,,,,,blocking,5.5
+Geometry,sensor offsets,m,,,,,blocking,exit gauge 2.0
+Material,hot flow-stress tests by grade,MPa,,,,,blocking,compression 850 to 1150 degC
+Material,CCT data,degC vs degC/s,,,,,needed for properties,table
+Signals,historian export,see mapping template,,,,,blocking for G1,3 months
+Constraints,approved envelopes and alarm bands,various,,,,,blocking for G3,signed sheet
+Evaluation,energy meters,kWh,,,,,needed for energy claims,mill bus 1 to 6
+Evaluation,electricity emission factor,kg CO2/kWh,,,,,needed for CO2 claims,value with region and year
